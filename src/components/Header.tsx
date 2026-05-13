@@ -75,6 +75,13 @@ export default function Header() {
                 ))}
               </div>
             </div>
+            <Link
+              href="/sponsor"
+              className="px-3 py-2 rounded-lg text-sm font-medium transition-colors ml-2"
+              style={{ color: "var(--accent)", border: "1px solid var(--accent)", borderRadius: "0.5rem" }}
+            >
+              Sponsor
+            </Link>
           </nav>
 
           <button
