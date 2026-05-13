@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/</loc><priority>1.0</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/json-formatter</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/base64</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/url-encoder</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/jwt-decoder</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/hash-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/uuid-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/timestamp</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/color-converter</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/regex-tester</loc><priority>0.8</priority></url>
+  <url><loc>https://wdnmdtonyma.github.io/devtoolbox/tools/markdown-preview</loc><priority>0.8</priority></url>
+</urlset>
